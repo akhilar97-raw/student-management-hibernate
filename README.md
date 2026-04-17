@@ -14,7 +14,7 @@ A Java console-based application that uses Hibernate ORM and HQL to manage stude
 ## Technologies Used
 
 * Java
-* Hibernate ORM
+* Hibernate ORM (HQL)
 * Oracle Database
 * Maven
 
