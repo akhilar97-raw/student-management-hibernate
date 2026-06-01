@@ -65,7 +65,7 @@ public class Student {
         this.score = score;
     }
 
-    // 🔥 Optional (but VERY useful for printing)
+
     @Override
     public String toString() {
         return id + " | " + name + " | " + age + " | " + city + " | " + score;
